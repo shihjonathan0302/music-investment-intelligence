@@ -4,6 +4,8 @@
 
 Built for APAN 5400 *Fundamentals of Data Engineering* at Columbia University (Group 5), on 15.9 million real listening events from ListenBrainz and artist metadata from MusicBrainz.
 
+[![Live demo](https://img.shields.io/badge/Live%20demo-music--investment--intelligence.streamlit.app-5EEAD4?style=for-the-badge&logo=streamlit&logoColor=white)](https://music-investment-intelligence.streamlit.app/)
+
 ![Home page](docs/screenshots/hero.png)
 
 ## Features
@@ -63,6 +65,9 @@ ListenBrainz + MusicBrainz  →  PySpark ETL  →  PostgreSQL + MongoDB  →  Fa
 
 ## Tech stack
 Python · PySpark · PostgreSQL · MongoDB · FastAPI · Streamlit · pandas · Altair · Plotly
+
+## Try it
+Open the live app: **https://music-investment-intelligence.streamlit.app/** (the free tier sleeps when idle, so the first load can take about 30 seconds).
 
 ## Run locally
 ```bash
